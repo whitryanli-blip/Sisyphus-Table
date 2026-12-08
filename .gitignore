@@ -1,0 +1,33 @@
+# SolidWorks temporary and backup files
+*.sldprt~
+*.sldasm~
+*.slddrw~
+*.swp
+*.swo
+*.bak
+*.tmp
+~$*
+
+# SolidWorks lock files
+*.sldprt.lck
+*.sldasm.lck
+*.slddrw.lck
+
+# KiCad temporary and backup files
+*-backups/
+*.kicad_prl
+*.lck
+
+# KiCad local history
+.history/
+
+# General temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build and development artifacts
+node_modules/
+dist/
+build/
+.vscode/

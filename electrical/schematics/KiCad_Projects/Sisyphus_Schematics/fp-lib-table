@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Sisyphus") (type "KiCad") (uri "${KIPRJMOD}/Sisyphus.pretty") (options "") (descr ""))
+)
